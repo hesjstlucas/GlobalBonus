@@ -1,0 +1,8 @@
+name: GlobalBonus
+version: 1.0
+main: net.star.globalbonus.GlobalBonus
+api-version: 1.21
+commands:
+  gb:
+    description: Add global fake player bonus
+    usage: /gb <number>
